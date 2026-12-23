@@ -1,0 +1,10 @@
+# local-only runtime files (tokens, logs, locks, python helper)
+token.txt
+bot.log
+bot.out.log
+bot.err.log
+supervisor.log
+bot.lock
+supervisor.lock
+local_heartbeat.txt
+__pycache__/
