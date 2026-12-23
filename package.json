@@ -1,0 +1,7 @@
+{
+  "name": "hidden-message-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram bot for the Hidden Message page, runs on GitHub Actions"
+}
